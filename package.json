@@ -72,7 +72,7 @@
     "vue": "^3.5.44",
     "vue-tsc": "^3.3.14"
   },
-  "packageManager": "pnpm@11.8.0",
+  "packageManager": "pnpm@12.20.0",
   "engines": {
     "node": ">=24.12",
     "pnpm": ">=10"
@@ -85,7 +85,8 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "onFail": "error"
+      "version": "12.20.0",
+      "onFail": "download"
     }
   }
 }
