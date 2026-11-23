@@ -14,6 +14,8 @@ A Californian living in Japan, Genji is now based in Tokyo.
 
 ## Career
 
+For my roles and highlights in more detail, see my [resume][resume].
+
 * Studied Information Management and Technology at the University of California, Santa Cruz.
 * Joined Cybozu as a new graduate in April 2019 and started learning Japanese.
 * Created developer content for Kintone and worked with the Kintone USA office for five years.
@@ -66,6 +68,7 @@ A Californian living in Japan, Genji is now based in Tokyo.
 [Kintone]: https://kintone.dev/
 [medium]: https://medium.com/ahandsel
 [qiita]: https://qiita.com/ahandsel
+[resume]: ./resume.md
 [talks]: https://github.com/ahandsel/talks
 [tokyo-geek]: https://ahandsel.github.io/tokyo-geek/
 [tokyo-hiker]: https://ahandsel.github.io/tokyo-hiker/

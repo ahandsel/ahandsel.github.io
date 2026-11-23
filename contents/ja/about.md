@@ -14,6 +14,8 @@
 
 ## 経歴
 
+職歴と実績の詳細は、[職務経歴][resume]をご覧ください。
+
 * カリフォルニア大学サンタクルーズ校で Information Management and Technology を専攻
 * 2019 年 4 月に新卒でサイボウズへ入社し、日本語を学び始める
 * 入社後 5 年間は、kintone の開発者向けコンテンツ制作と kintone USA オフィスとの連携を担当
@@ -68,6 +70,7 @@
 [kintone]: https://kintone.dev/
 [medium]: https://medium.com/ahandsel
 [qiita]: https://qiita.com/ahandsel
+[resume]: ./resume.md
 [talks]: https://github.com/ahandsel/talks
 [tokyo-geek]: https://ahandsel.github.io/tokyo-geek/
 [tokyo-hiker]: https://ahandsel.github.io/tokyo-hiker/

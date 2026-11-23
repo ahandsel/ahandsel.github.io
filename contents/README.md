@@ -14,12 +14,14 @@ The language switcher in the nav is rendered automatically from the `locales` co
 * `/en/` → [`en/index.md`](./en/index.md) (English home)
 * `/en/about` → [`en/about.md`](./en/about.md) (English about)
 * `/en/projects` → [`en/projects.md`](./en/projects.md) (English projects)
+* `/en/resume` → [`en/resume.md`](./en/resume.md) (English resume)
 * `/en/talks` → [`en/talks.md`](./en/talks.md) (English talks)
 * `/ja/` → [`ja/index.md`](./ja/index.md) (Japanese home)
 * `/ja/about` → [`ja/about.md`](./ja/about.md) (Japanese about)
 * `/ja/projects` → [`ja/projects.md`](./ja/projects.md) (Japanese projects)
+* `/ja/resume` → [`ja/resume.md`](./ja/resume.md) (Japanese resume)
 * `/ja/talks` → [`ja/talks.md`](./ja/talks.md) (Japanese talks)
-* `/about`, `/projects`, and `/talks` → redirect stubs generated at build time that point to the canonical English path
+* `/about`, `/projects`, `/resume`, and `/talks` → redirect stubs generated at build time that point to the canonical English path
 
 When adding a new page, create the file in both locales and register it under the matching `themeConfig.nav` and `themeConfig.sidebar` entries in `.vitepress/config.mts`.
 

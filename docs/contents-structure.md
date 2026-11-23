@@ -15,11 +15,13 @@
 │   ├───📄 about.md
 │   ├───📄 index.md
 │   ├───📄 projects.md
+│   ├───📄 resume.md
 │   └───📄 talks.md
 ├───📁 ja/
 │   ├───📄 about.md
 │   ├───📄 index.md
 │   ├───📄 projects.md
+│   ├───📄 resume.md
 │   └───📄 talks.md
 ├───📁 public/
 │   ├───📄 cat-icon-background.png

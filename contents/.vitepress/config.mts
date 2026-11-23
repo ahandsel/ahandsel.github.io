@@ -75,6 +75,7 @@ export default defineConfig({
         nav: [
           { text: 'Home', link: '/en/' },
           { text: 'About', link: '/en/about' },
+          { text: 'Resume', link: '/en/resume' },
           { text: 'Talks', link: '/en/talks' },
           { text: 'Projects', link: '/en/projects' },
         ],
@@ -83,6 +84,7 @@ export default defineConfig({
             text: 'Introduction',
             items: [
               { text: 'About', link: '/en/about' },
+              { text: 'Resume', link: '/en/resume' },
               { text: 'Talks', link: '/en/talks' },
               { text: 'Projects', link: '/en/projects' },
             ],
@@ -98,6 +100,7 @@ export default defineConfig({
         nav: [
           { text: 'ホーム', link: '/ja/' },
           { text: '自己紹介', link: '/ja/about' },
+          { text: '職務経歴', link: '/ja/resume' },
           { text: '登壇資料', link: '/ja/talks' },
           { text: 'プロジェクト', link: '/ja/projects' },
         ],
@@ -106,6 +109,7 @@ export default defineConfig({
             text: 'はじめに',
             items: [
               { text: '自己紹介', link: '/ja/about' },
+              { text: '職務経歴', link: '/ja/resume' },
               { text: '登壇資料', link: '/ja/talks' },
               { text: 'プロジェクト', link: '/ja/projects' },
             ],
