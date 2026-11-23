@@ -24,7 +24,7 @@ module.exports = {
       // argparse v2+ is distributed under Python-2.0, which requires attention for usage.
       'argparse@2.0.1',
       // argparse v3 declares the PSF-2.0 license.
-      'argparse@3.0.2',
+      'argparse@3.0.4',
     ],
   },
   overrideLicense: (dep) => {

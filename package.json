@@ -56,23 +56,23 @@
     "@cybozu/license-manager": "1.4.2",
     "@prettier/plugin-xml": "^3.4.2",
     "@types/node": "^26.6.6",
-    "markdownlint-cli2": "^0.24.0",
+    "markdownlint-cli2": "^0.24.1",
     "markdownlint-rule-relative-links": "^5.1.4",
     "markdownlint-rule-search-replace": "^1.2.0",
-    "prettier": "^3.9.10",
-    "prettier-plugin-packagejson": "^3.0.3",
+    "prettier": "^3.10.1",
+    "prettier-plugin-packagejson": "^3.1.0",
     "prettier-plugin-sh": "^0.20.2",
     "prettier-plugin-sql": "^0.20.0",
     "prettier-plugin-toml": "^4.1.0",
-    "sh-syntax": "^0.7.0",
+    "sh-syntax": "^0.8.7",
     "tree-extended": "^4.6.0",
     "typescript": "^6.0.3",
-    "vitepress": "2.0.0-alpha.20",
-    "vitepress-plugin-llms": "^1.14.0",
-    "vue": "^3.5.44",
+    "vitepress": "2.0.0-alpha.21",
+    "vitepress-plugin-llms": "^1.15.0",
+    "vue": "^3.5.45",
     "vue-tsc": "^3.3.14"
   },
-  "packageManager": "pnpm@12.20.0",
+  "packageManager": "pnpm@12.21.0",
   "engines": {
     "node": ">=24.12",
     "pnpm": ">=10"
@@ -80,12 +80,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": ">=24.12",
+      "version": "26.13.1",
       "onFail": "error"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.20.0",
+      "version": "12.21.0",
       "onFail": "download"
     }
   }
